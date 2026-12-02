@@ -1,0 +1,35 @@
+/* PORTFOLIO */
+.reel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 34px;margin-top:10px}
+.tape-card{color-scheme:light;position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:#fff;border:2px solid var(--ink);padding:14px 12px 12px;box-shadow:var(--soft);transform:rotate(var(--tilt,0deg));transition:transform .2s,box-shadow .2s}
+.tape-card:hover{transform:rotate(var(--tilt,0deg)) translateY(-5px);box-shadow:var(--soft),6px 8px 0 var(--mus)}
+.tape-card:focus-visible{outline:3px dashed var(--tom);outline-offset:5px}
+.tape-card .dg{border:1px solid #222}
+.tape-card h3{font:28px/1.05 "Permanent Marker",cursive;margin:2px 4px 4px;padding-right:84px}
+.tape-card p{margin:0 4px 12px;font-size:16px}
+.tape-card .open{position:absolute;right:14px;top:16px;font:20px/1 "VT323",monospace;background:var(--ink);color:var(--mus);padding:4px 8px}
+.dg{position:relative;container-type:inline-size;overflow:hidden;background:#efe6d2}
+.dg>img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.dg .zoom{position:absolute;right:8px;bottom:8px;font:18px/1 "VT323",monospace;background:var(--ink);color:var(--mus);padding:4px 8px;text-decoration:none}
+/* pop-up */
+.reel-pop{color-scheme:light;color:var(--ink);width:min(1180px,94vw);max-height:94vh;padding:0;border:3px solid var(--ink);background:#fdfdfc;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);overflow:auto}
+.reel-pop::backdrop{background:rgba(17,17,17,.78)}
+.reel-pop .bar{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:var(--paper);padding:8px 10px 8px 16px;font:22px/1 "VT323",monospace}
+.reel-pop .bar b{color:var(--tom)}
+.reel-pop .x{font:18px/1 "Archivo Black",sans-serif;background:var(--mus);color:var(--ink);border:0;padding:8px 12px;cursor:pointer}
+.reel-pop .x:focus-visible{outline:3px dashed var(--tom);outline-offset:2px}
+.reel-pop .stage{padding:16px 16px 0}
+.reel-pop .head{padding:22px 24px 4px}
+.reel-pop h3{font:clamp(30px,3.6vw,44px)/1 "Archivo Black",sans-serif;letter-spacing:-1px;margin:0 0 10px}
+.reel-pop .tagline{display:inline-block;background:var(--mus);padding:2px 8px;margin:0}
+.reel-pop .copy{padding:18px 24px 22px;max-width:46em}
+.reel-pop .copy p{margin:0 0 12px;font-size:18px}
+.reel-pop .nav2{display:flex;justify-content:space-between;gap:10px;padding:0 24px 24px}
+.reel-pop .nav2 button{color:var(--ink);font:16px "Archivo Black",sans-serif;background:#fff;border:2px solid var(--ink);padding:8px 12px;cursor:pointer}
+.reel-pop .nav2 button:hover{background:var(--mus)}
+html.popped{overflow:hidden}
+@media(max-width:820px){.reel-grid{grid-template-columns:minmax(0,1fr);gap:28px}.tape-card{padding:8px 8px 14px}.tape-card h3{font-size:24px}.tape-card h3{padding-right:76px}.tape-card .open{right:10px;top:12px;font-size:17px}
+ .reel-pop{position:fixed;inset:0;margin:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;border:0}
+ .reel-pop .stage{padding:0}.dg .zoom{font-size:14px;right:4px;bottom:4px;padding:2px 6px}.reel-pop .dg{border-block:2px solid var(--ink)}
+ .reel-pop .head{padding:16px 16px 2px}.reel-pop .copy{padding:14px 16px 18px}.reel-pop .copy p{font-size:16px}
+ .reel-pop .nav2{padding:0 16px calc(20px + env(safe-area-inset-bottom))}
+ .reel-pop .bar{font-size:19px;padding:6px 6px 6px 12px}.reel-pop .x{font-size:15px;padding:8px 10px}}
