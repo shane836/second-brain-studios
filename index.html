@@ -113,11 +113,6 @@ h1 .ch{display:inline-block;font:.42em/1 "VT323",monospace;letter-spacing:0;back
 .mascot img{display:block;width:100%;filter:drop-shadow(2px 4px 4px rgba(0,0,0,.2))}
 .mascot span{position:absolute;left:-150px;bottom:8%;font:19px/1.05 "Permanent Marker",cursive;color:var(--tom);transform:rotate(-8deg);white-space:nowrap}
 .sticker{position:absolute;z-index:7;font:17px/1.1 "Permanent Marker",cursive;background:#fff;border:1px solid #bbb;padding:6px 10px;box-shadow:var(--soft)}
-/* TICKER */
-.ticker{position:relative;background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;font:22px/1 "Archivo Black",sans-serif;letter-spacing:.03em;padding:14px 0;border-block:4px solid var(--tom);margin:10px 0}
-.ticker .lbl{position:absolute;left:0;top:0;bottom:0;z-index:2;display:flex;align-items:center;background:var(--tom);color:#fff;font:26px/1 "VT323",monospace;padding:0 18px 0 24px;animation:none}
-.ticker div{display:inline-block;animation:tick 80s linear infinite}
-@keyframes tick{to{transform:translateX(-50%)}}
 /* ZINE SECTIONS */
 .band{padding:clamp(40px,6vw,80px) max(4vw,16px);max-width:1320px;margin:auto;position:relative}
 .q{display:block;margin:0 0 10px}
@@ -140,17 +135,12 @@ h2.pk{background:var(--tom)}
 .intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px clamp(24px,4vw,64px);align-items:end}
 .intro .prose{margin:0 0 30px;max-width:34em}
 .howgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
-.howgrid .file{margin:6px 0 0}
 .cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 28px;margin-top:48px;text-align:center}
 .cta .prose{margin:0}.cta .btn{margin:0}
 .rundown{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .rundown li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px dashed var(--ink)}
 .rundown time{font:26px/1 "VT323",monospace;padding-top:2px}
 .rundown b{display:block;font:23px/1.15 "Archivo Black",sans-serif;margin-bottom:4px}
-.file{position:relative;max-width:34em;margin:44px 0 0;background:#fff;border:1px solid #cfcfcf;padding:38px 24px 20px;box-shadow:var(--soft);line-height:26px;
- background-image:linear-gradient(transparent 27px,rgba(230,60,60,.45) 27px 28px,transparent 28px),repeating-linear-gradient(transparent 0 25px,rgba(40,140,225,.22) 25px 26px);background-position:0 0,0 30px}
-.file b{font:20px "Permanent Marker",cursive}
-.fill{background:#fff2a8;outline:2px dashed var(--tom);outline-offset:2px;padding:0 4px}
 .shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:10px}
 .vhs{display:flex;flex-direction:column;gap:14px;transform:rotate(var(--tilt,0deg));transition:transform .2s}
 .vhs:hover{transform:rotate(var(--tilt,0deg)) translateY(-4px)}
@@ -179,25 +169,28 @@ h2.pk{background:var(--tom)}
 /* CONTACT / END OF BROADCAST */
 .contact{text-align:center;padding:clamp(40px,6vw,80px) max(4vw,16px) 0}
 .contact h2{text-wrap:balance}
-.contact .btn{margin-top:6px}
+.book-note{margin:0 auto 22px}
+.book{position:relative;max-width:640px;margin:0 auto;text-align:left;background:#fff;border:3px solid var(--ink);box-shadow:var(--soft);padding:26px clamp(16px,4vw,30px) 24px;display:grid;gap:16px}
+.book label{display:grid;gap:6px;font:19px/1.2 "Permanent Marker",cursive}
+.book small{font:15px "Special Elite",monospace}
+.book input,.book textarea{font:16px/1.4 "Special Elite",Courier,monospace;color:var(--ink);background:#fdfdfc;border:2px solid var(--ink);border-radius:0;padding:11px 12px;width:100%}
+.book textarea{resize:vertical;min-height:110px}
+.book input:focus-visible,.book textarea:focus-visible{outline:3px dashed var(--tom);outline-offset:2px}
+.book .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.book .btn{margin:4px 0 0;border:0;cursor:pointer;justify-self:start}
+.book .btn[disabled]{opacity:.6;cursor:wait}
+.book .hp{position:absolute;left:-9999px}
+.book .msg{margin:0;min-height:1.4em}.book .msg:empty{display:none}
+.book .msg.ok{background:var(--mus);padding:10px 12px;font-size:18px}.book .msg.err{color:#b0005a}
+@media(max-width:600px){.book .row2{grid-template-columns:minmax(0,1fr)}}
 .wave{width:clamp(150px,18vw,210px);margin-bottom:6px}
-.sbs-form{max-width:560px;margin:18px auto 0;display:grid;gap:14px;text-align:left}
-.sbs-form label{display:grid;gap:6px;font:20px/1 "VT323",monospace;letter-spacing:.04em;text-transform:uppercase}
-.sbs-form input,.sbs-form textarea{font:17px/1.45 inherit;font-family:inherit;color:var(--ink);background:var(--paper);border:2px solid var(--ink);padding:10px 12px;box-shadow:var(--soft);width:100%;box-sizing:border-box}
-.sbs-form textarea{min-height:120px;resize:vertical}
-.sbs-form input:focus,.sbs-form textarea:focus{outline:3px solid var(--mus);outline-offset:1px}
-.sbs-form .btn{justify-self:center;border:0;cursor:pointer}
-.sbs-form .btn:hover{background:var(--tom)}
-.sbs-form .btn[disabled]{opacity:.6;cursor:wait}
-.sbs-status{text-align:center;font:22px/1.2 "VT323",monospace;min-height:1.2em;margin:0}
-.sbs-hp{position:absolute;left:-9999px;opacity:0}
 .endbars{margin-top:56px;height:110px;display:flex;position:relative}
 .endbars i{flex:1}
 .endbars b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-1.5deg);background:var(--ink);color:var(--paper);font:clamp(18px,2.6vw,28px)/1.1 "VT323",monospace;padding:8px 14px;white-space:nowrap}
 @media(max-width:960px){.hero{grid-template-columns:minmax(0,1fr)}.tvzone{max-width:680px}.shelf{grid-template-columns:minmax(0,1fr);max-width:520px;margin-inline:auto}.intro,.howgrid{grid-template-columns:minmax(0,1fr)}.intro .prose{margin-bottom:20px}}
 @media(max-width:720px){nav{flex-wrap:nowrap}.logo{font-size:16px;white-space:nowrap;gap:6px}.logo img{width:40px}.burger{display:flex;flex:none}nav ul{display:none;position:absolute;right:max(4vw,16px);top:100%;z-index:60;flex-direction:column;gap:2px;background:#fff;border:2px solid var(--ink);box-shadow:var(--soft);padding:10px 14px;min-width:200px}nav ul.open{display:flex}nav ul a{display:block;padding:10px 6px;font-size:22px}}
 @media(max-width:600px){.tv{padding:16px 16px 96px;border-radius:24px}.knobs{left:0;right:0;top:auto;bottom:14px;width:auto;flex-direction:row;justify-content:center;gap:14px}.grille{width:90px;height:46px}.knob{width:52px;height:52px}.knob.small{width:38px;height:38px}
- .burst{width:84px;left:-8px;top:96px}.mascot{right:-10px;bottom:-44px;width:120px}.mascot span{display:none}.tl-h{right:20px}.duo{grid-template-columns:minmax(0,1fr)}.card:nth-child(1){transform:rotate(2deg)}.rundown li{grid-template-columns:58px minmax(0,1fr);gap:12px}.ticker{font-size:18px}.card{grid-template-columns:70px minmax(0,1fr)}.card img{width:70px}.endbars b{white-space:normal;width:84%;text-align:center}}
+ .burst{width:84px;left:-8px;top:96px}.mascot{right:-10px;bottom:-44px;width:120px}.mascot span{display:none}.tl-h{right:20px}.duo{grid-template-columns:minmax(0,1fr)}.card:nth-child(1){transform:rotate(2deg)}.rundown li{grid-template-columns:58px minmax(0,1fr);gap:12px}.card{grid-template-columns:70px minmax(0,1fr)}.card img{width:70px}.endbars b{white-space:normal;width:84%;text-align:center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <link rel="stylesheet" href="portfolio.css"></head><body>
@@ -274,8 +267,7 @@ h2.pk{background:var(--tom)}
   <li><time>7:50</time><div><b>Write it down once.</b>We write clear instructions for the jobs you repeat, so you're not explaining the same thing every Monday.</div></li>
   <li><time>8:00</time><div><b>Run it on a real week.</b>Then we fix whatever breaks. Something always breaks the first week.</div></li>
  </ol>
- <div><aside class="file"><span class="tape" style="left:44%;top:-12px;transform:rotate(3deg)"></span><b>From the case files:</b> <span class="fill">[FILL IN: one real before/after, two sentences. What the job was, and what it looks like now.]</span></aside>
- <a class="btn" href="#packages" style="margin-top:28px">See the packages</a></div>
+ <div><a class="btn" href="#packages" style="margin-top:6px">See the packages</a></div>
  </div>
 </section>
 <section class="band" id="work">
@@ -303,7 +295,7 @@ h2.pk{background:var(--tom)}
   </article>
   <article class="vhs">
    <div class="shell">
-    <div class="lab"><span class="len">T-90</span><h3>AI Concierge Setup</h3><span class="price"><small>from </small>$1,500</span></div>
+    <div class="lab"><span class="len">T-90</span><h3>AI Concierge Setup</h3><span class="price"><small>from </small>$4,500</span></div>
     <div class="win" aria-hidden="true"><i class="reel" style="--d:24cqw"></i><i class="reel" style="--d:24cqw"></i></div>
     <div class="grip" aria-hidden="true"><b>VHS</b></div>
    </div>
@@ -324,14 +316,19 @@ h2.pk{background:var(--tom)}
 <footer class="contact" id="contact">
  <img class="wave" src="img/mascot.webp" alt="Second Brain Studios mascot giving a thumbs up" loading="lazy"><br>
  <h2>Still watching? Let's talk.</h2>
- <form class="sbs-form" id="sbsForm" novalidate>
-  <input class="sbs-hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <label>Name<input name="name" autocomplete="name" required></label>
-  <label>Email<input name="email" type="email" autocomplete="email" required></label>
-  <label>Business <small>(optional)</small><input name="business" autocomplete="organization"></label>
-  <label>What job would you like to stop doing?<textarea name="message" required></textarea></label>
-  <button class="btn" type="submit">Book a consultation</button>
-  <p class="sbs-status" id="sbsStatus" role="status" aria-live="polite"></p>
+ <p class="prose book-note">Tell us the job you'd most like to stop doing. Shane and Steve will get back to you to set up a time.</p>
+ <form action='/' class='book' id='consult' method='POST' name='consultation'>
+  <span class="tape" style="left:-26px;top:-12px;transform:rotate(-24deg)"></span>
+  <input type="hidden" name="form-name" value="consultation">
+  <p class="hp"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+  <div class="row2">
+   <label>Your name<input name="name" autocomplete="name" required></label>
+   <label>Email<input type="email" name="email" autocomplete="email" required></label>
+  </div>
+  <label><span>Business name <small>(optional)</small></span><input name="business" autocomplete="organization"></label>
+  <label>What job do you want to hand off?<textarea name="job" rows="4" required placeholder="Invoices, follow-ups, the weekly report…"></textarea></label>
+  <button class="btn" type="submit">Send it →</button>
+  <p class="msg" id="consultMsg" role="status" aria-live="polite"></p>
  </form>
  <div class="endbars" aria-hidden="true">
   <i style="background:#c0c0c0"></i><i style="background:#c0c000"></i><i style="background:#00c0c0"></i><i style="background:#00c000"></i><i style="background:#c000c0"></i><i style="background:#c00000"></i><i style="background:#0000c0"></i>
@@ -339,25 +336,6 @@ h2.pk{background:var(--tom)}
  </div>
 </footer>
 <script>
-/* contact form → hello@secondbrainstudios.co (FormSubmit) */
-(()=>{
- const f=document.getElementById('sbsForm'),out=document.getElementById('sbsStatus');if(!f)return;
- f.addEventListener('submit',async e=>{
-  e.preventDefault();
-  if(f._honey.value)return;
-  const v=n=>f[n].value.trim();
-  if(!v('name')||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))||!v('message')){out.textContent='Please add your name, email and the job.';return}
-  const b=f.querySelector('button');b.disabled=true;out.textContent='Sending…';
-  try{
-   const r=await fetch('https://formsubmit.co/ajax/hello@secondbrainstudios.co',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-    body:JSON.stringify({name:v('name'),email:v('email'),business:v('business'),message:v('message'),_replyto:v('email'),_subject:'New consultation request from '+v('name'),_template:'table',_captcha:'false'})});
-   const j=await r.json().catch(()=>({}));
-   if(!r.ok||String(j.success)==='false')throw 0;
-   f.reset();out.textContent='Got it. We\'ll be in touch soon.';
-  }catch(_){out.textContent='Something went wrong. Email hello@secondbrainstudios.co instead.'}
-  finally{b.disabled=false}
- });
-})();
 {
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  /* the show */
@@ -378,12 +356,18 @@ h2.pk{background:var(--tom)}
  knob.addEventListener('click',turn);
  screen.addEventListener('click',e=>{if(!e.target.closest('a'))turn()});
  knob2.addEventListener('click',()=>{deg2-=45;knob2.style.transform=`rotate(${deg2}deg)`;fuzz()});
+ /* consultation form: posts to Netlify Forms, stays on the page */
+ const form=document.getElementById('consult'),msg=document.getElementById('consultMsg');
+ form.addEventListener('submit',e=>{
+  e.preventDefault();const btn=form.querySelector('button');btn.disabled=true;msg.className='msg';msg.textContent='Sending…';
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
+   .then(r=>{if(!r.ok)throw 0;form.querySelectorAll('label,.row2,button').forEach(el=>el.remove());msg.className='msg ok';msg.textContent="Got it, thanks! We'll email you soon to find a time."})
+   .catch(()=>{btn.disabled=false;msg.className='msg err';msg.textContent="That didn't go through. Please try again in a minute."});
+ });
  /* mobile menu */
  const bg=document.getElementById('burger'),menu=document.getElementById('menu');
  bg.addEventListener('click',()=>{const o=menu.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
  menu.addEventListener('click',e=>{if(e.target.closest('a')){menu.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
- /* ticker */
- if(document.getElementById('tick'))document.getElementById('tick').textContent="NOW ACCEPTING BRAINS ✂ RESTAURANTS ✂ BIKE SHOPS ✂ FLORISTS ✂ PLUMBERS ✂ BOOKSTORES ✂ TAQUERIAS ✂ SALONS ✂ HARDWARE STORES ✂ ".repeat(4);
 }
 </script>
 <script src="portfolio.js"></script>
