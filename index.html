@@ -2,10 +2,10 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Second Brain Studios · Shane and Steve make AI easy</title>
-<meta name="description" content="Shane Mason and Steve Jackson set up AI for small businesses: a plan, your tools hooked up, instructions written for the jobs you repeat, and custom agents. Packages from $500.">
+<meta name="description" content="Shane Mason and Steve Jackson set up AI for LA service firms that work around real estate: property managers, realtors, CPAs, lawyers, contractors and designers. Start with a $500 AI Kickstart.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://secondbrainstudios.co/">
 <meta property="og:title" content="Second Brain Studios · Shane and Steve make AI easy">
-<meta property="og:description" content="Give the boring work to the robots. AI setup for small businesses, from $500.">
+<meta property="og:description" content="Give the boring work to the robots. AI setup for real-estate service firms, from $500.">
 <meta property="og:image" content="https://secondbrainstudios.co/img/share.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -179,10 +179,28 @@ h2.pk{background:var(--tom)}
 .book .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .book .btn{margin:4px 0 0;border:0;cursor:pointer;justify-self:start}
 .book .btn[disabled]{opacity:.6;cursor:wait}
-.book .hp{position:absolute;left:-9999px}
+.book .hp{display:none!important}
 .book .msg{margin:0;min-height:1.4em}.book .msg:empty{display:none}
 .book .msg.ok{background:var(--mus);padding:10px 12px;font-size:18px}.book .msg.err{color:#b0005a}
 @media(max-width:600px){.book .row2{grid-template-columns:minmax(0,1fr)}}
+.who-line{max-width:33em;margin:0 0 16px;font-size:17px;background:var(--mus);border:2px solid var(--ink);padding:10px 14px}
+.hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-top:24px}.hero-links .btn{margin:0}.hero-links a.alt{font:18px "Permanent Marker",cursive}
+.deal-box{background:#fff;border:2px solid var(--ink);box-shadow:var(--soft);padding:20px 22px;margin:0}
+.deal-box h3{font:24px/1.1 "Archivo Black",sans-serif;margin:0 0 10px}.deal-box ul{margin:0;padding-left:1.2em}.deal-box li{margin:6px 0}
+.proof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin:0 0 44px}
+.case-file{background:#fff;border:2px solid var(--ink);box-shadow:var(--soft);padding:22px;position:relative}
+.case-file h3{font:26px/1.1 "Permanent Marker",cursive;margin:0 0 10px}.case-file .impact{display:inline-block;background:var(--mus);padding:2px 8px;margin-bottom:12px}
+.case-file p{margin:8px 0 0}.case-file b{font-family:"Archivo Black",sans-serif}
+.quotes{display:grid;gap:20px}
+.quotes blockquote{margin:0;background:#fff;border-left:6px solid var(--tom);box-shadow:var(--soft);padding:16px 18px}
+.quotes cite{display:block;margin-top:8px;font:15px "Archivo Black",sans-serif;font-style:normal}
+.more-work{margin:0 0 18px}
+.vhs.start .shell{outline:4px solid var(--tom);outline-offset:4px}
+.start-tag{position:absolute;right:-10px;top:-18px;z-index:7;font:20px/1 "Archivo Black",sans-serif;background:var(--tom);color:#fff;padding:6px 10px;transform:rotate(6deg);box-shadow:var(--soft)}
+.contact-alt{margin:0 0 18px}
+@media(max-width:960px){.proof{grid-template-columns:minmax(0,1fr)}}
+/* phones and tablets: the TV right above already shows both faces, so drop the repeat headshots */
+@media(max-width:960px){.card{grid-template-columns:minmax(0,1fr)}.card img{display:none}}
 .wave{width:clamp(150px,18vw,210px);margin-bottom:6px}
 .endbars{margin-top:56px;height:110px;display:flex;position:relative}
 .endbars i{flex:1}
@@ -202,8 +220,10 @@ h2.pk{background:var(--tom)}
  <div>
   <h1>Shane and Steve <mark>make AI easy.</mark><span class="tape" style="left:-30px;top:-22px;width:64px;transform:rotate(-16deg)"></span></h1>
   <p class="sub"><span class="tape" style="right:-34px;top:-10px;transform:rotate(22deg);width:70px"></span>Save time and money. Give the boring work to robots.</p>
-  <p class="lede">We're two small-business guys in LA who got tired of doing our own paperwork, so we handed it to AI. Now we set that up for people like you: email, calendar and files connected to your preferred AI, instructions written for the jobs you repeat, and a lesson plan so you can keep running it without us.</p>
-  <a class="btn" href="#packages">Packages starting from $500 →</a>
+  <p class="who-line"><b>Who we help:</b> property managers, realtors, CPAs, lawyers, contractors and designers. Small LA firms whose work runs around real estate.</p>
+  <p class="lede">We're two small-business guys in LA who got tired of doing our own paperwork, so we handed it to AI. Now we set that up for firms like yours: email, calendar and files connected to Claude, instructions written for the jobs you repeat, and a lesson plan so you can keep running it without us.</p>
+  <div class="hero-links"><a class="btn" href="#packages">Start with the $500 Kickstart →</a>
+  <a class="alt" href="#contact" data-calendly>or book a 20-min intro call</a></div>
  </div>
 
  <div class="tvzone">
@@ -245,7 +265,7 @@ h2.pk{background:var(--tom)}
    <p>Fifteen years in small and family-owned businesses, including five as an institutionally backed commercial real estate entrepreneur in Los Angeles.</p></div></div>
   <div class="card"><span class="tape" style="right:-20px;top:-10px;transform:rotate(28deg)"></span><img src="img/steve.webp" alt="Steve Jackson, photo cut out with scissors" loading="lazy">
    <div><h3>Steve Jackson</h3><span class="role">the explainer</span>
-   <p>Reporter, then special-ed teacher, then nonprofit tech. Now he teaches nonprofits and community-based businesses how to put AI to work. His writing has run in:</p>
+   <p>Reporter, then special-ed teacher, then nonprofit tech. Now he teaches small businesses and community organizations how to put AI to work. His writing has run in:</p>
    <div class="bylines">
     <span style="font-family:'Abril Fatface'">SF Weekly</span>
     <span style="font-family:'Archivo Black'">San Francisco Magazine</span>
@@ -263,16 +283,30 @@ h2.pk{background:var(--tom)}
  <div class="howgrid">
  <ol class="rundown">
   <li><time>7:30</time><div><b>Figure out what to hand off.</b>We look at your week with you and pick the one or two jobs worth handing off first. Usually it's the one you complain about.</div></li>
-  <li><time>7:40</time><div><b>Hook up what you already use.</b>Your email, calendar and files, connected to Claude or ChatGPT, whichever suits you. Nothing new to learn if we can help it.</div></li>
+  <li><time>7:40</time><div><b>Hook up what you already use.</b>Your email, calendar and files, connected to Claude. Nothing new to learn if we can help it.</div></li>
   <li><time>7:50</time><div><b>Write it down once.</b>We write clear instructions for the jobs you repeat, so you're not explaining the same thing every Monday.</div></li>
   <li><time>8:00</time><div><b>Run it on a real week.</b>Then we fix whatever breaks. Something always breaks the first week.</div></li>
  </ol>
- <div><a class="btn" href="#packages" style="margin-top:6px">See the packages</a></div>
+ <div><aside class="deal-box"><h3>How the $4,500 Concierge Setup works</h3><ul>
+   <li><b>Six hours of meetings with us.</b> We walk through your week, pick the jobs to hand off, and set permissions together.</li>
+   <li><b>We build out your Claude.</b> Connected to your email, calendar and files, with written instructions for the jobs you repeat.</li>
+   <li><b>We test it on real work</b> and fix what breaks, then show you how to run it day to day.</li></ul></aside>
+ <a class="btn" href="#packages" style="margin-top:22px">See the packages</a></div>
  </div>
 </section>
 <section class="band" id="work">
  <div class="intro"><div>  <h2 class="pk">Tonight's reruns.</h2></div>
- <p class="prose">A few of the systems we've built. Click one to see how it runs.</p></div>
+ <p class="prose">One real before and after, what clients say, and a few of the systems we've built.</p></div>
+ <div class="proof">
+  <div class="case-file"><span class="tape" style="left:40%;top:-12px;transform:rotate(3deg)"></span><h3>From the case files: monthly financials</h3><span class="impact">About 40 hours saved a month</span>
+   <p><b>Before:</b> every month, QuickBooks reports were downloaded, filed, reconciled and reformatted by hand.</p>
+   <p><b>After:</b> a script pulls the reports out of the inbox and turns them into an Excel report that's ready for review.</p></div>
+  <div class="quotes">
+   <blockquote>“Shane helped scale marketing and sales while keeping admin work manageable. He explained how to use AI to streamline newsletter production, and his AI-powered CRM customizations made it easier to keep our records up to date.”<cite>Naza Holliman, Marketing Manager, Del Rey Wine Center</cite></blockquote>
+   <blockquote>“Steve and Shane are a great crew and a lot of fun to work with. They put together a quick Halloween campaign activation that leveraged AI video models to deliver a creative and memorable 30-second short film.”<cite>Joseph Frantz, CEO, TimeSentry</cite></blockquote>
+  </div>
+ </div>
+ <p class="prose more-work">More systems we've built. Click one to see how it runs.</p>
  <div class="reel-grid" id="reels"></div>
 </section>
 <dialog class="reel-pop" id="reelPop" aria-label="Project details">
@@ -285,21 +319,21 @@ h2.pk{background:var(--tom)}
 <section class="band" id="packages">
  <h2 class="pk">What's it cost?</h2>
  <div class="shelf">
-  <article class="vhs">
-   <div class="shell">
+  <article class="vhs start">
+   <div class="shell"><span class="start-tag">Start here</span>
     <div class="lab"><span class="len">T-30</span><h3>AI Kickstart</h3><span class="price">$500</span></div>
     <div class="win" aria-hidden="true"><i class="reel" style="--d:30cqw"></i><i class="reel" style="--d:17cqw"></i></div>
     <div class="grip" aria-hidden="true"><b>VHS</b></div>
    </div>
-   <p>We sit down with you, look at how you work, and tell you which AI tools are worth paying for and which aren't. You leave knowing what to try first, plus a short learning plan if you want to go further.</p>
+   <p>We sit down with you, look at how you work, and tell you which AI tools are worth paying for and which aren't. You leave knowing what to try first, plus a short learning plan if you want to go further. Most clients start here.</p>
   </article>
   <article class="vhs">
    <div class="shell">
-    <div class="lab"><span class="len">T-90</span><h3>AI Concierge Setup</h3><span class="price"><small>from </small>$4,500</span></div>
+    <div class="lab"><span class="len">T-90</span><h3>AI Concierge Setup</h3><span class="price">$4,500</span></div>
     <div class="win" aria-hidden="true"><i class="reel" style="--d:24cqw"></i><i class="reel" style="--d:24cqw"></i></div>
     <div class="grip" aria-hidden="true"><b>VHS</b></div>
    </div>
-   <p>We learn how your business runs, then connect the tools you already use to the AI you pick. We set the permissions together, so it only sees what it should, and show you how to use it day to day.</p>
+   <p>Six hours of meetings with us, plus we build out your Claude: connected to the tools you already use, with permissions we set together so it only sees what it should, and instructions for the jobs you repeat. Then we show you how to use it day to day.</p>
   </article>
   <article class="vhs" style="--tilt:-5deg">
    <div class="shell">
@@ -310,17 +344,18 @@ h2.pk{background:var(--tom)}
    <p>We build one searchable place for everything your business knows: documents, procedures, and the stuff that only lives in someone's head. Then we build agents on top of it for specific jobs, like drafting follow-ups or pulling together the weekly report.</p>
   </article>
  </div>
- <div class="cta"><p class="prose">Not sure which one? Tell us the job you'd most like to stop doing.</p>
- <a class="btn" href="#contact">Book a consultation</a></div>
+ <div class="cta"><p class="prose">Not sure which one? Start with the $500 Kickstart, or grab 20 minutes with us first.</p>
+ <a class="btn" href="#contact" data-calendly>Book a consultation</a></div>
 </section>
 <footer class="contact" id="contact">
  <img class="wave" src="img/mascot.webp" alt="Second Brain Studios mascot giving a thumbs up" loading="lazy"><br>
  <h2>Still watching? Let's talk.</h2>
  <p class="prose book-note">Tell us the job you'd most like to stop doing. Shane and Steve will get back to you to set up a time.</p>
- <form action='/' class='book' id='consult' method='POST' name='consultation'>
+ <p class="contact-alt" data-calendly-only hidden><a class="btn" href="#contact" data-calendly>Book a consultation (20-min intro call)</a></p>
+ <form name="consultation" id="consult" class="book" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
   <span class="tape" style="left:-26px;top:-12px;transform:rotate(-24deg)"></span>
   <input type="hidden" name="form-name" value="consultation">
-  <p class="hp"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+  <p class="hp" hidden aria-hidden="true"><label>Skip this field: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
   <div class="row2">
    <label>Your name<input name="name" autocomplete="name" required></label>
    <label>Email<input type="email" name="email" autocomplete="email" required></label>
@@ -356,6 +391,12 @@ h2.pk{background:var(--tom)}
  knob.addEventListener('click',turn);
  screen.addEventListener('click',e=>{if(!e.target.closest('a'))turn()});
  knob2.addEventListener('click',()=>{deg2-=45;knob2.style.transform=`rotate(${deg2}deg)`;fuzz()});
+ /* Calendly: paste the 20-min intro call link here and every "Book a consultation" button uses it */
+ const CALENDLY_URL='';
+ if(CALENDLY_URL){
+  document.querySelectorAll('[data-calendly]').forEach(a=>{a.href=CALENDLY_URL;a.target='_blank';a.rel='noopener'});
+  document.querySelectorAll('[data-calendly-only]').forEach(el=>el.hidden=false);
+ }
  /* consultation form: posts to Netlify Forms, stays on the page */
  const form=document.getElementById('consult'),msg=document.getElementById('consultMsg');
  form.addEventListener('submit',e=>{
